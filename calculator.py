@@ -71,8 +71,6 @@ def display_menu():
     """Display the main menu."""
     print("\nWelcome to SyntecxHub Calculator!")
 
-# ---------- Main Program ----------
-
 def main():
     history = []
 
